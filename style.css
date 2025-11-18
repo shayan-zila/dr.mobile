@@ -1,0 +1,85 @@
+:root{
+  --bg:#f5f7fb;
+  --card:#fff;
+  --accent:#2563eb;
+  --muted:#6b7280;
+  --danger:#ef4444;
+}
+*{box-sizing:border-box}
+body{
+  font-family: "Vazirmatn", "Segoe UI", Roboto, sans-serif;
+  margin:0;
+  background:var(--bg);
+  color:#111827;
+  -webkit-font-smoothing:antialiased;
+  direction:rtl;
+}
+.topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 16px;
+  background:linear-gradient(90deg,#fff,#fbfdff);
+  border-bottom:1px solid #e6eef8;
+}
+.topbar h1{font-size:18px;margin:0}
+.topbar .controls button{
+  margin-left:8px;
+  padding:6px 10px;
+  border-radius:6px;
+  border:1px solid #d1e3ff;
+  background:#fff;
+  cursor:pointer;
+}
+.container{
+  display:flex;
+  gap:12px;
+  padding:12px;
+}
+
+/* Products */
+.products-section{flex:1}
+.quick-tags{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.tag-btn{
+  padding:6px 10px;border-radius:6px;border:1px solid #e0e7ff;background:#fff;cursor:pointer;font-size:13px
+}
+.products-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(120px,1fr));
+  gap:10px;
+}
+.card{
+  background:var(--card);
+  border-radius:10px;
+  padding:10px;
+  box-shadow:0 1px 2px rgba(2,6,23,0.06);
+  display:flex;flex-direction:column;align-items:center;
+  cursor:pointer;transition:transform .08s;
+}
+.card:active{transform:scale(.995)}
+.card img{width:64px;height:64px;object-fit:contain;margin-bottom:8px}
+.card .name{font-size:13px;text-align:center;min-height:36px}
+.card .price{font-size:12px;color:var(--accent);margin-top:6px}
+.card .stock{font-size:11px;color:var(--muted);margin-top:4px}
+
+/* Sidebar */
+.sidebar{
+  width:320px;background:#fff;border-radius:10px;padding:12px;box-shadow:0 1px 3px rgba(2,6,23,0.06);
+}
+.sales-summary{max-height:60vh;overflow:auto}
+.sale-row{display:flex;justify-content:space-between;padding:8px;border-bottom:1px dashed #f1f5f9}
+.sale-row .meta{font-size:13px}
+.sale-row .qty{font-weight:600}
+
+/* Snackbar */
+.snackbar{
+  position:fixed;left:16px;right:16px;bottom:16px;background:#111827;color:#fff;padding:10px;border-radius:8px;display:flex;justify-content:space-between;align-items:center;
+}
+.snackbar.hidden{display:none}
+.snackbar button{background:transparent;border:0;color:#fff;cursor:pointer;margin-left:10px}
+
+/* responsive */
+@media(max-width:900px){
+  .container{flex-direction:column}
+  .sidebar{width:100%}
+}

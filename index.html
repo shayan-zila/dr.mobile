@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سریع-نمونه</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header class="topbar">
+        <h1>سریع - موبایل فروشی (نمونه)</h1>
+        <div class="controls">
+            <button id="exportCsvBtn">خروجی</button>
+            <button id="clerBtn">پاک کردن همه خرجی ها</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="products-section">
+            <div class="quick-tags" id="tags"></div>
+            <div id="productsGrid"></div>
+        </section>
+
+        <aside class="sidebar">
+            <h2>خلاصه فروش</h2>
+            <div id="salesSummary" class="sales-summary"></div>
+            <div class="summary-footer">
+                <div> تعداد آیتم ها <span id="totalItems">0</span> </div>
+                <div> جمع مبلغ <b id="totalAmount">0</b> </div>
+            </div>
+        </aside>
+    </main>
+
+
+    <div id="snackbar" class="snackbar hidden">
+        ثبت شد
+        <button id="undoBtn">لغو</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
